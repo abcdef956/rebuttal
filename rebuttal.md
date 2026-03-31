@@ -36,7 +36,7 @@
 
 ***For Reviewer k2oH***
 
-**Tab 3: Hyperparameter search spaces for all methods.**
+**Table 3: Hyperparameter search spaces for all methods.**
 | **Method** | **Hyperparameter(s) / Search Space** |
 | :--- | :--- |
 | Common|  $lr \in \{0.01, 0.05, 0.1\}$ |
@@ -50,7 +50,7 @@
 | Ours| $r \in \{0.03, 0.05, 0.07\}$ |
 | FedAvg & SCAFFOLD |  $lr \in \{0.01, 0.03, 0.05, 0.07, 0.09, 0.11, 0.13, 0.15, 0.17\}$ |
 
-**Tab 4: Peak test accuracy under optimal hyperparameter configurations.**
+**Table 4: Peak test accuracy under optimal hyperparameter configurations.**
 | Method | CIFAR-10 Best Params (LR / Specific) | CIFAR-10 Acc (%) | CIFAR-100 Best Params (LR / Specific) | CIFAR-100 Acc (%) |
 | :--- | :---: | :---: | :---: | :---: |
 | FedAvg | 0.05 / - | 59.29 | 0.1 / - | 29.15 |
@@ -65,7 +65,7 @@
 | **Ours** | **0.1 / 0.05** | **78.67** | **0.1 / 0.07** | **42.49** |
 
 
-**Tab5: Round=800 with $\alpha = 0.1$.**
+**Table 5: Round=800 with $\alpha = 0.1$.**
 | Method | CIFAR-10 | CIFAR-100 |
 | :--- | :---: | :---: |
 | FedAvg | 71.21 | 38.19 |
@@ -79,7 +79,7 @@
 
 **Response to W1 and Q2 about Evaluation protocol.**
 
-**Tab6: Results over three runs with different random seeds. Accuracy (mean ± std) is reported for CIFAR-10, CIFAR-100, and Tiny-ImageNet under different data heterogeneity settings ($\alpha$).**
+**Table 6: Results over three runs with different random seeds. Accuracy (mean ± std) is reported for CIFAR-10, CIFAR-100, and Tiny-ImageNet under different data heterogeneity settings ($\alpha$).**
 
 | Method | CIFAR-10 ($\alpha=0.6$) | CIFAR-10 ($\alpha=0.1$) | CIFAR-100 ($\alpha=0.6$) | CIFAR-100 ($\alpha=0.1$) | Tiny-ImageNet ($\alpha=0.6$) | Tiny-ImageNet ($\alpha=0.1$) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -96,7 +96,7 @@
 
 **Response to W2 about Incomplete Baselines on Additional Datasets.**
 
-**Tab7: Results on BloodMNIST**
+**Table 7: Results on BloodMNIST**
 
 | Method | BloodMNIST ($\alpha=0.6$) | BloodMNIST ($\alpha=0.1$) |
 | :--- | :---: | :---: |
@@ -107,7 +107,7 @@
 | **Our Method** | **94.12** | **90.38** |
 
 
-**Tab8: Results on FEMNIST with client active ratio = 0.05 and 0.1**
+**Table 8: Results on FEMNIST with client active ratio = 0.05 and 0.1**
 
 | Method | Active Ratio = 0.05 | Active Ratio = 0.1 |
 | :--- | :---: | :---: |
@@ -118,7 +118,7 @@
 | **FedAvg + Our Method** | **81.58** | **82.56** |
 
 
-**Tab9: Results on CIFAR-10-C and CIFAR-100-C using ResNet-20 with 15 clients. The corruption severity is set to 3 and the client active ratio is 0.5.**
+**Table 9: Results on CIFAR-10-C and CIFAR-100-C using ResNet-20 with 15 clients. The corruption severity is set to 3 and the client active ratio is 0.5.**
 | Method | CIFAR-10-C | CIFAR-100-C |
 | :--- | :---: | :---: |
 | FedAvg | 82.91 | 46.21 |
@@ -129,7 +129,7 @@
 | **SCAFFOLD + Our Method** | **83.83** | **50.88** |
 
 
-**Tab10: Performance comparison across the spectrum of data decentralization and heterogeneity. In Centralized learning, the baseline is standard SGD; in Federated learning, the baseline is FedAvg. While our spectral filtering slightly degrades performance in standard centralized training (where gradients are unbiased), it provides increasingly massive gains as data becomes more decentralized and heterogeneous.**
+**Table 10: Performance comparison across the spectrum of data decentralization and heterogeneity. In Centralized learning, the baseline is standard SGD; in Federated learning, the baseline is FedAvg. While our spectral filtering slightly degrades performance in standard centralized training (where gradients are unbiased), it provides increasingly massive gains as data becomes more decentralized and heterogeneous.**
 | Training Setting | CIFAR-10 Baseline | CIFAR-10 Ours | CIFAR-10 $\Delta$ | CIFAR-100 Baseline | CIFAR-100 Ours | CIFAR-100 $\Delta$ |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Centralized (IID)** | **92.87** | 92.22 | -0.65 | **68.66** | 67.09 | -1.57 |
