@@ -48,7 +48,7 @@
 | FedLWS | $\beta \in \{0.01, 0.03, 0.05\}$ |
 | FedDisco |  $disco-a \in \{0.4, 0.5, 0.6\}$|
 | Ours| $r \in \{0.03, 0.05, 0.07\}$ |
-| FedAvg & SCAFFOLD |  $lr \in \{0.01, 0.03, 0.05, 0.07, 0.09, 0.11, 0.13, 0.15, 0.17\}$ |
+| FedAvg & SCAFFOLD |  $lr \in \{0.01, 0.03, 0.05, 0.07, 0.09, 0.1, 0.11, 0.13, 0.15\}$ |
 
 **Table 4: Peak test accuracy under optimal hyperparameter configurations.**
 | Method | CIFAR-10 Best Params (LR / Specific) | CIFAR-10 Acc (%) | CIFAR-100 Best Params (LR / Specific) | CIFAR-100 Acc (%) |
